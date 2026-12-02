@@ -1,0 +1,26 @@
+# >>> BUILD : adresses à dossiers servies depuis les copies à la racine (dépôt « Drop new files »)
+/assets/*   /:splat   200!
+/les-personnages/*   /:splat.html   200!
+/portfolio-collections/portfolio/*   /:splat.html   200!
+# <<< BUILD
+
+/presse  /about-3-3  301!
+# News Maritime : page France forcée, anciennes adresses de zone
+/news-maritime          /news-maritime.html   200!
+/news-maritime/         /news-maritime.html   200!
+/news-maritime/manche        /news-maritime-manche        301!
+/news-maritime/atlantique    /news-maritime-atlantique    301!
+/news-maritime/mediterranee  /news-maritime-mediterranee  301!
+/news-maritime/outre-mer     /news-maritime-outre-mer     301!
+
+
+# Pages de modèle Wix jamais utilisées (boutique, réservations, événements) : renvoi vers l'accueil
+/book-online                    /   301
+/event-list                     /   301
+/challenges                     /   301
+/event-details/*                /   301
+/product-page/*                 /   301
+/service-page/*                 /   301
+/booking-calendar/*             /   301
+/about-2                        /about-1-2   301
+/portfolio-collections/portfolio  /portfolio   301

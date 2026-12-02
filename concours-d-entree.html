@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Concours d&#x27;entrée de l&#x27;École navale : 15 questions, 3 manches, saurez-vous être admis ?</title>
+<meta name="description" content="Pleville.com|Choisissez votre nom de corsaire, affrontez le Port, la Haute Mer et la Tempête, utilisez vos jokers et décrochez votre lettre d&#x27;admission à l&#x27;École navale des Capitaines Historiens. Gratuit, sans inscription.">
+<meta property="og:title" content="Concours d&#x27;entrée de l&#x27;École navale : 15 questions, 3 manches, saurez-vous être admis ?">
+<meta property="og:description" content="Pleville.com|Choisissez votre nom de corsaire, affrontez le Port, la Haute Mer et la Tempête, utilisez vos jokers et décrochez votre lettre d&#x27;admission à l&#x27;École navale des Capitaines Historiens. Gratuit, sans inscription.">
+<meta property="og:site_name" content="Corsaire Georges-René Pléville Le Pelley">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.pleville.com/concours-d-entree">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&display=swap">
+<link rel="stylesheet" href="/assets/style.css?v=20">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Pléville Le Pelley<small>Corsaire de Granville · 1726-1805</small></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <ul class="nav" id="nav">
+      <li><a href="/accueil-pleville">Accueil</a></li>
+      <li><a href="/le-quizz">Course Duvivier</a></li>
+      <li><a href="/about-5-2">Avis de recherche</a></li>
+      <li><a href="/georges-rene-pleville-le-pelley">Pléville Le Pelley</a></li>
+      <li><a href="/copie-de-granville-1726">Granville 1731</a></li>
+      <li><a href="/ecole-navale">École navale</a></li>
+      <li><a href="/about-3-3">Presse</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="/about-3-4">Alerte IA</a></li>
+    </ul>
+  </div>
+</header>
+<div class="depart" id="appel">
+  <div class="dep-in">
+    <a class="dep-titre" href="https://caporigines.com/#quiz" title="S'inscrire et jouer : gratuit, en une minute">🏁 La Course Duvivier</a>
+    <a class="dep-ins" href="https://caporigines.com/#quiz">⚓ Enregistrement pour la course<small>Nouveau joueur : gratuit, en une minute</small></a>
+    <p class="dep-fin">Embarquement jusqu'au <b>dimanche 6 décembre à minuit</b><span id="appel-cd"></span></p>
+  </div>
+</div>
+<script>
+(function(){var fin=new Date('2026-12-07T00:00:00+01:00'),b=document.getElementById('appel'),c=document.getElementById('appel-cd');
+function t(){var ms=fin-new Date();if(ms<=0){b.remove();return;}var j=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
+c.textContent=' · encore '+(j?j+' j ':'')+h+' h'+(j?'':' '+m+' min');}t();setInterval(t,60000);})();
+</script>
+<main>
+<style>
+.game-wrap { background: radial-gradient(1200px 600px at 20% -10%, #1aa3b5 0%, #0d5f6b 45%, #082f37 100%); color: #fff; padding: 40px 0 56px; min-height: 80vh; }
+.game { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+.screen { display: none; animation: pop .35s ease; }
+.screen.on { display: block; }
+@keyframes pop { from { opacity: 0; transform: translateY(10px) scale(.98); } to { opacity: 1; transform: none; } }
+.game h1, .game h2 { color: #fff; }
+.game .kick { display: inline-block; background: var(--sun); color: #3a2a00; font-weight: 800; font-size: .85rem; border-radius: 999px; padding: 4px 14px; margin-bottom: 12px; }
+.panel-g { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 22px; padding: 22px; backdrop-filter: blur(4px); }
+.live { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: .9rem; background: rgba(0,0,0,.25); border-radius: 999px; padding: 6px 14px; }
+.live i { width: 9px; height: 9px; border-radius: 50%; background: #5fd39d; box-shadow: 0 0 0 0 rgba(95,211,157,.7); animation: pulse 1.6s infinite; }
+@keyframes pulse { 70% { box-shadow: 0 0 0 10px rgba(95,211,157,0); } 100% { box-shadow: 0 0 0 0 rgba(95,211,157,0); } }
+.field { display: flex; gap: 8px; margin: 10px 0 18px; flex-wrap: wrap; }
+.field input { flex: 1; min-width: 200px; font: 700 1.15rem var(--font-body); padding: 12px 16px; border-radius: 14px; border: 2px solid rgba(255,255,255,.35); background: rgba(255,255,255,.95); color: var(--ink); }
+.ships { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 8px 0 20px; }
+.ship { background: rgba(255,255,255,.1); border: 2px solid rgba(255,255,255,.2); border-radius: 16px; padding: 12px 8px; text-align: center; color: #fff; cursor: pointer; font: 700 .9rem var(--font-body); }
+.ship .ic { font-size: 1.9rem; display: block; }
+.ship small { display: block; font-weight: 600; opacity: .8; font-size: .75rem; margin-top: 2px; }
+.ship.sel { border-color: var(--sun); background: rgba(255,194,61,.18); transform: translateY(-2px); }
+@media (max-width: 560px) { .ships { grid-template-columns: repeat(2, 1fr); } }
+.hud { display: grid; grid-template-columns: 1fr auto auto; gap: 10px; align-items: center; margin-bottom: 14px; font-weight: 800; }
+.hud .round { font-family: var(--font-display); font-size: 1.05rem; }
+.pill { background: rgba(0,0,0,.28); border-radius: 999px; padding: 6px 14px; white-space: nowrap; }
+.pill.gold { background: var(--sun); color: #3a2a00; }
+.timer { height: 10px; background: rgba(255,255,255,.2); border-radius: 99px; overflow: hidden; margin-bottom: 16px; }
+.timer span { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, #5fd39d, var(--sun), var(--coral)); transition: width .1s linear; }
+.qcard { background: #fff; color: var(--ink); border-radius: 22px; padding: 22px; box-shadow: 0 18px 40px rgba(0,0,0,.3); }
+.qcard .qn { font-size: .8rem; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.qcard .qt { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.25; margin: 6px 0 16px; }
+.answers { display: grid; gap: 10px; }
+.answers button { text-align: left; border: 2px solid var(--line); background: var(--surface-2); color: var(--ink); border-radius: 14px; padding: 12px 14px; font: 700 1rem var(--font-body); cursor: pointer; transition: transform .1s; }
+.answers button:hover:not(:disabled) { border-color: var(--sea); transform: translateX(3px); }
+.answers button.ok { background: #d9f2e6; border-color: #2e9e6b; }
+.answers button.ko { background: #ffe1dc; border-color: var(--coral); animation: shake .3s; }
+.answers button.gone { opacity: .25; }
+@keyframes shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+.jokers { display: flex; gap: 8px; justify-content: center; margin-top: 14px; flex-wrap: wrap; }
+.joker { background: rgba(255,255,255,.12); border: 2px solid rgba(255,255,255,.3); color: #fff; border-radius: 999px; padding: 8px 14px; font: 800 .9rem var(--font-body); cursor: pointer; }
+.joker:disabled { opacity: .3; cursor: default; }
+.feedback { margin-top: 14px; padding: 12px 14px; border-radius: 14px; background: var(--surface-2); font-size: .95rem; }
+.feedback b { font-family: var(--font-display); }
+.combo { position: fixed; left: 50%; top: 38%; transform: translate(-50%,-50%) scale(.5); font: 700 clamp(2rem,6vw,3.4rem) var(--font-display); color: var(--sun); text-shadow: 0 6px 20px rgba(0,0,0,.45); pointer-events: none; opacity: 0; z-index: 50; }
+.combo.show { animation: combo 1s ease forwards; }
+@keyframes combo { 20% { opacity: 1; transform: translate(-50%,-50%) scale(1.1); } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%,-80%) scale(1); } }
+.big { font: 700 clamp(2.4rem, 7vw, 4rem) var(--font-display); color: var(--sun); line-height: 1; }
+.stats-g { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 16px 0; }
+.stats-g div { background: rgba(0,0,0,.25); border-radius: 14px; padding: 12px; text-align: center; }
+.stats-g strong { display: block; font: 700 1.6rem var(--font-display); color: var(--sun); }
+.share { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0; }
+.share a, .share button { background: rgba(255,255,255,.14); color: #fff; border: 2px solid rgba(255,255,255,.3); border-radius: 999px; padding: 8px 14px; font: 800 .9rem var(--font-body); text-decoration: none; cursor: pointer; }
+.board { list-style: none; margin: 0; padding: 0; counter-reset: r; }
+.board li { display: grid; grid-template-columns: 34px 1fr auto; gap: 10px; padding: 8px 10px; border-radius: 12px; counter-increment: r; }
+.board li::before { content: counter(r); font-weight: 800; color: var(--sun); }
+.board li:nth-child(odd) { background: rgba(255,255,255,.06); }
+.board li.me { background: rgba(255,194,61,.25); }
+.board small { opacity: .75; }
+#letter { width: 100%; max-width: 560px; border-radius: 16px; box-shadow: 0 18px 40px rgba(0,0,0,.4); display: block; margin: 0 auto; }
+#confetti { position: fixed; inset: 0; pointer-events: none; z-index: 40; }
+.game a { color: var(--sun); }
+.game .btn.ghost { color: #fff; }
+</style>
+
+<div class="game-wrap">
+<canvas id="confetti"></canvas>
+<div class="combo" id="combo"></div>
+<div class="game">
+
+  <!-- 1. Accueil -->
+  <div class="screen on" id="s-home">
+    <span class="kick">Concours d'entrée · gratuit · 4 minutes</span>
+    <h1>Avez-vous l'étoffe d'un corsaire ?</h1>
+    <p class="lead" style="font-size:1.15rem">15 questions. 3 manches : <strong>le Port</strong>, <strong>la Haute Mer</strong>, <strong>la Tempête</strong>. Un chronomètre, trois jokers, des bordées de points… et au bout, votre <strong>lettre d'admission</strong> à l'École navale des Capitaines Historiens.</p>
+    <p><span class="live"><i></i><span id="liveCount">Des candidats</span> déjà admis</span></p>
+    <div class="panel-g" style="margin-top:16px">
+      <label for="pname"><strong>1. Votre nom de corsaire</strong></label>
+      <div class="field"><input id="pname" maxlength="28" placeholder="Ex. : Louve des Chausey" autocomplete="off"><button class="btn" type="button" id="dice">🎲 Au hasard</button></div>
+      <strong>2. Votre navire</strong>
+      <div class="ships" id="ships">
+        <button type="button" class="ship sel" data-ship="Frégate"><span class="ic">⛵</span>Frégate<small>rapide et sûre</small></button>
+        <button type="button" class="ship" data-ship="Brigantin"><span class="ic">🚢</span>Brigantin<small>agile au vent</small></button>
+        <button type="button" class="ship" data-ship="Chébec"><span class="ic">🛶</span>Chébec<small>l'éclair de Méditerranée</small></button>
+        <button type="button" class="ship" data-ship="Terre-neuvier"><span class="ic">🐟</span>Terre-neuvier<small>le navire de Pléville</small></button>
+      </div>
+      <button class="btn" type="button" id="go" style="font-size:1.1rem;padding:14px 26px">Larguer les amarres ⚓</button>
+      <p style="font-size:.85rem;opacity:.8;margin-top:10px">Aucune donnée personnelle : seul votre nom de corsaire apparaîtra, et seulement si vous choisissez de l'inscrire au tableau des admis.</p>
+    </div>
+  </div>
+
+  <!-- 2. Intermède de manche -->
+  <div class="screen" id="s-round">
+    <div class="panel-g" style="text-align:center">
+      <span class="kick" id="r-kick"></span>
+      <h2 id="r-title" style="font-size:clamp(2rem,6vw,3rem)"></h2>
+      <p id="r-text" style="font-size:1.1rem"></p>
+      <div id="r-news" style="margin:12px 0"></div>
+      <button class="btn" type="button" id="r-go">C'est parti !</button>
+    </div>
+  </div>
+
+  <!-- 3. Question -->
+  <div class="screen" id="s-q">
+    <div class="hud"><span class="round" id="h-round"></span><span class="pill" id="h-streak">🔥 ×1</span><span class="pill gold" id="h-score">0 pts</span></div>
+    <div class="timer"><span id="h-timer"></span></div>
+    <div class="qcard">
+      <span class="qn" id="q-n"></span>
+      <p class="qt" id="q-t"></p>
+      <div class="answers" id="q-a"></div>
+      <div class="feedback" id="q-f" hidden></div>
+      <div style="text-align:right;margin-top:12px"><button class="btn" type="button" id="q-next" hidden>Suivante →</button></div>
+    </div>
+    <div class="jokers">
+      <button class="joker" type="button" id="j-50">🔭 Longue-vue · 50/50</button>
+      <button class="joker" type="button" id="j-hint">🦜 Perroquet · indice</button>
+      <button class="joker" type="button" id="j-time">⏳ Sablier · +10 s</button>
+    </div>
+  </div>
+
+  <!-- 4. Résultat -->
+  <div class="screen" id="s-end">
+    <div class="panel-g">
+      <span class="kick">Résultat du concours</span>
+      <h2 id="e-title"></h2>
+      <div class="big" id="e-score"></div>
+      <p id="e-text"></p>
+      <div class="stats-g"><div><strong id="e-good"></strong>bonnes réponses</div><div><strong id="e-streak"></strong>meilleure bordée</div><div><strong id="e-rank">–</strong>rang au tableau</div></div>
+      <canvas id="letter" width="1080" height="1350" aria-label="Lettre d'admission"></canvas>
+      <div class="share">
+        <button type="button" id="dl">⬇️ Télécharger ma lettre</button>
+        <a id="sh-x" target="_blank" rel="noopener">X</a>
+        <a id="sh-fb" target="_blank" rel="noopener">Facebook</a>
+        <a id="sh-li" target="_blank" rel="noopener">LinkedIn</a>
+        <a id="sh-wa" target="_blank" rel="noopener">WhatsApp</a>
+        <button type="button" id="sh-copy">🔗 Copier le défi</button>
+      </div>
+      <div class="actions">
+        <button class="btn" type="button" id="save">🏆 Graver mon nom au tableau des admis</button>
+        <button class="btn ghost" type="button" id="again">Retenter ma chance</button>
+        <a class="btn ghost" href="/ecole-navale">Découvrir le programme de l'École</a>
+      </div>
+      <p id="save-msg" style="font-weight:700"></p>
+    </div>
+    <div class="panel-g" style="margin-top:16px">
+      <h2 style="font-size:1.4rem">🏆 Tableau des admis</h2>
+      <ol class="board" id="board"><li>Chargement…</li></ol>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<script>
+(function(){
+var SB='https://qcbukqknvyzzastjkinp.supabase.co/rest/v1/', KEY='sb_publishable_m1EIVNWUOrh2irlj-rDTDQ_pYtsMpRl';
+function api(path,opt){opt=opt||{};opt.headers=Object.assign({apikey:KEY,Authorization:'Bearer '+KEY,'Content-Type':'application/json'},opt.headers||{});return fetch(SB+path,opt).then(function(r){if(!r.ok)throw r;return r.status===201&&opt.method==='POST'?r.json():r.json();});}
+function $(id){return document.getElementById(id);}
+function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
+
+var ROUNDS=[
+ {kick:'Manche 1 / 3',title:'⚓ Le Port',text:'On s\'échauffe à quai. Cinq questions pour prouver que vous savez où est l\'avant d\'un navire.'},
+ {kick:'Manche 2 / 3',title:'🌊 La Haute Mer',text:'Le vent fraîchit. Les mots du bord, les oiseaux, la morue : seuls les vrais matelots tiennent la cadence.'},
+ {kick:'Manche 3 / 3',title:'⛈️ La Tempête',text:'Dernière manche. Archives, Mémoires, actualité : les questions des Capitaines Historiens. Gardez vos jokers !'}
+];
+var Q=[
+ ["En regardant vers l'avant d'un navire, de quel côté se trouve bâbord ?",["À gauche","À droite","Au-dessus de la ligne de flottaison"],0,"Pensez à « ba-gauche, tri-droite ».","Bâbord, c'est à gauche ; tribord, à droite."],
+ ["Qu'est-ce qui fait d'un corsaire autre chose qu'un pirate ?",["Un drapeau noir","Une lettre de marque de son souverain","Un navire plus petit"],1,"C'est un document officiel.","La lettre de marque autorise, en temps de guerre, à attaquer les navires ennemis. Sans elle : piraterie."],
+ ["À bord, comment appelait-on le plus jeune de l'équipage ?",["Le mousse","Le gabier","Le timonier"],0,"Pléville l'était à douze ans.","Le mousse, souvent âgé de 10 à 15 ans. Pléville l'a été en 1739 sur le Comte de Torigny."],
+ ["Un navire file 10 nœuds. Quelle distance parcourt-il en une heure ?",["10 kilomètres","10 milles marins","10 lieues"],1,"Le nœud est une vitesse de marin.","Un nœud = un mille marin (1 852 m) par heure."],
+ ["Quel poisson a fait la fortune des marins de Granville au XVIIIᵉ siècle ?",["Le thon","La sardine","La morue"],2,"On la pêchait à Terre-Neuve.","La morue de Terre-Neuve : en 1776, Granville était le premier port morutier de France."],
+ ["Sur un trois-mâts, quel est le mât le plus à l'arrière ?",["La misaine","L'artimon","Le beaupré"],1,"Le beaupré est à l'avant… et ce n'est pas la misaine.","De l'avant vers l'arrière : misaine, grand mât, artimon."],
+ ["Que fait un gabier ?",["Il manœuvre les voiles dans la mâture","Il soigne les blessés","Il tient les comptes du bord"],0,"Il a le pied marin… et en hauteur.","Le gabier travaille en haut des mâts pour établir ou réduire les voiles."],
+ ["« Prendre un ris », c'est…",["Mouiller l'ancre","Réduire la surface d'une voile","Hisser le pavillon"],1,"On le fait quand le vent forcit.","Prendre un ris, c'est réduire la voilure en repliant une bande de voile."],
+ ["Quel oiseau de mer plonge en piqué depuis plusieurs dizaines de mètres ?",["Le fou de Bassan","Le goéland argenté","Le macareux moine"],0,"Son nom évoque la folie.","Le fou de Bassan plonge ailes repliées pour pêcher sous l'eau."],
+ ["La « morue verte », c'est…",["Une morue avariée","Une morue salée à bord, sans séchage","Une espèce tropicale"],1,"Elle ne voit jamais la grève.","Salée en cale sur les bancs ; la morue sèche, elle, est séchée à terre."],
+ ["1739 : le jeune Pléville part pour Gaspé. Peut-on faire la course contre les Anglais ?",["Oui, la guerre fait rage","Non, la France et l'Angleterre sont en paix","Oui, mais seulement le dimanche"],1,"La guerre ne reprend qu'en 1744.","Paix jusqu'en 1744 : en 1739, les Granvillais sont des morutiers, pas des corsaires."],
+ ["Où sont conservés les rôles d'équipage des navires de Granville ?",["Au Service historique de la Défense, à Cherbourg","À la mairie de Granville","Au Louvre"],0,"C'est un service de la Défense, en Normandie.","SHD de Cherbourg, série 12 P : l'Inscription maritime du quartier de Granville."],
+ ["Pléville a perdu sa jambe droite en 1744. Que lui arrive-t-il face à l'amiral Anson en 1746 ?",["Il est fait chevalier","Un boulet emporte sa jambe de bois","Il capture le navire amiral"],1,"Sa jambe… mais pas celle de chair.","« Ma jambe de bois fut emportée », écrit-il dans ses Mémoires."],
+ ["D'après le rapport Sicard (1731), quel loyer symbolique payait le fondateur anglais de Granville ?",["Une barrique de cidre","Un chapeau de roses vermeilles","Une morue d'argent"],1,"C'est fleuri.","Un chapeau de roses vermeilles, payable à la Saint-Jean-Baptiste."],
+ ["Actualité : qui a remporté la Route du Rhum 2026 en Ultim, avec un nouveau record ?",["Tom Laperche","François Gabart","Charles Caudrelier"],0,"Il a 29 ans et vient de la Trinité-sur-Mer.","Tom Laperche (SVR-Lazartigue), arrivé à Pointe-à-Pitre le 8 novembre 2026. Lisez nos News Maritime !"]
+];
+var NAMES=['Louve des Chausey','Le Requin de la Haute Ville','Capitaine Brise-Lames','La Mouette Rousse','Corsaire du Roc','Gabier Têtu','La Terreur du Boscq','Morue Sèche','Capitaine Tempête','La Sirène de Granville','Le Loup de Gaspé','Duvivier le Second','Bosco Fil-d\'Étoupe','Dame de Cap Lihou'];
+var S={name:'',ship:'Frégate',i:0,score:0,good:0,streak:0,best:0,t:0,timer:null,jok:{'50':1,hint:1,time:1},saved:false};
+var TIME=20;
+
+function show(id){document.querySelectorAll('.screen').forEach(function(s){s.classList.remove('on')});$(id).classList.add('on');window.scrollTo({top:0,behavior:'smooth'});}
+
+// compteur et nom
+api('ecole_admissions?select=id',{headers:{Prefer:'count=exact',Range:'0-0'}}).then(function(){}).catch(function(){});
+fetch(SB+'ecole_admissions?select=id',{headers:{apikey:KEY,Authorization:'Bearer '+KEY,Prefer:'count=exact',Range:'0-0'}}).then(function(r){var c=r.headers.get('content-range');var n=c?parseInt(c.split('/')[1],10):0;$('liveCount').textContent=(n>0?n.toLocaleString('fr-FR'):'Les premiers')+(n>1?' candidats':' candidats');}).catch(function(){});
+var saved=store('pv-name'); if(saved) $('pname').value=saved;
+$('dice').onclick=function(){$('pname').value=NAMES[Math.floor(Math.random()*NAMES.length)];};
+document.querySelectorAll('.ship').forEach(function(b){b.onclick=function(){document.querySelectorAll('.ship').forEach(function(x){x.classList.remove('sel')});b.classList.add('sel');S.ship=b.dataset.ship;};});
+$('go').onclick=function(){var n=$('pname').value.trim(); if(n.length<2){n=NAMES[Math.floor(Math.random()*NAMES.length)];$('pname').value=n;} S.name=n.slice(0,28); store('pv-name',S.name); startRound(0);};
+
+var NEWS=null;
+api('news_maritime?select=id,titre,source_url&order=publie_le.desc,id.desc&limit=3').then(function(d){NEWS=d;}).catch(function(){});
+
+function startRound(r){
+  var R=ROUNDS[r]; $('r-kick').textContent=R.kick; $('r-title').textContent=R.title; $('r-text').textContent=R.text;
+  var n=NEWS&&NEWS[r]; $('r-news').innerHTML=n?'<small>📰 Pendant ce temps, en mer : <a href="/news-maritime#n'+n.id+'">'+esc(n.titre)+'</a></small>':'';
+  show('s-round'); $('r-go').onclick=function(){show('s-q');ask();};
+}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function mult(){return S.streak>=5?2:S.streak>=3?1.5:1;}
+function hud(){var r=Math.floor(S.i/5);$('h-round').textContent=ROUNDS[Math.min(r,2)].title;$('h-score').textContent=S.score.toLocaleString('fr-FR')+' pts';$('h-streak').textContent='🔥 ×'+mult();}
+function ask(){
+  var q=Q[S.i]; hud(); $('q-n').textContent='Question '+(S.i+1)+' / '+Q.length; $('q-t').textContent=q[0];
+  $('q-f').hidden=true; $('q-next').hidden=true; var box=$('q-a'); box.innerHTML='';
+  q[1].forEach(function(o,k){var b=document.createElement('button');b.type='button';b.textContent=o;b.onclick=function(){answer(k)};box.appendChild(b);});
+  $('j-50').disabled=!S.jok['50']; $('j-hint').disabled=!S.jok.hint; $('j-time').disabled=!S.jok.time;
+  S.t=TIME; S.start=Date.now(); S.limit=TIME*1000; clearInterval(S.timer);
+  S.timer=setInterval(tick,100); tick();
+}
+function tick(){var left=S.limit-(Date.now()-S.start); $('h-timer').style.width=Math.max(0,left/S.limit*100)+'%'; if(left<=0){clearInterval(S.timer);answer(-1);}}
+function answer(k){
+  clearInterval(S.timer); var q=Q[S.i], btns=$('q-a').querySelectorAll('button');
+  btns.forEach(function(b,j){b.disabled=true;if(j===q[2])b.classList.add('ok');});
+  var f=$('q-f'), ok=k===q[2];
+  if(ok){
+    S.streak++; S.best=Math.max(S.best,S.streak); S.good++;
+    var left=Math.max(0,S.limit-(Date.now()-S.start)), speed=Math.round(100*left/S.limit), pts=Math.round((100+speed)*mult());
+    S.score+=pts; f.innerHTML='<b>Bonne réponse ! +'+pts+' pts</b>'+(speed>70?' ⚡ éclair !':'')+'<br>'+q[4];
+    if(S.streak===3) combo('🔥 Bordée ×1,5 !'); else if(S.streak===5) combo('💥 Bordée ×2 !'); else if(S.streak>5&&S.streak%3===0) combo('🏴‍☠️ '+S.streak+' d\'affilée !');
+  } else {
+    if(k>=0) btns[k].classList.add('ko'); S.streak=0;
+    f.innerHTML='<b>'+(k<0?'Le sablier est vide !':'Raté…')+'</b> '+q[4];
+  }
+  f.hidden=false; hud();
+  $('q-next').textContent=S.i===Q.length-1?'Voir mon résultat 🏁':((S.i+1)%5===0?'Manche suivante →':'Suivante →'); $('q-next').hidden=false;
+}
+$('q-next').onclick=function(){S.i++; if(S.i>=Q.length) return end(); if(S.i%5===0) startRound(S.i/5); else ask();};
+$('j-50').onclick=function(){if(!S.jok['50'])return;S.jok['50']=0;this.disabled=true;var q=Q[S.i],btns=$('q-a').querySelectorAll('button'),wrong=[];btns.forEach(function(b,j){if(j!==q[2])wrong.push(b)});wrong[Math.floor(Math.random()*wrong.length)].classList.add('gone');wrong.forEach(function(b){if(b.classList.contains('gone'))b.disabled=true;});};
+$('j-hint').onclick=function(){if(!S.jok.hint)return;S.jok.hint=0;this.disabled=true;var f=$('q-f');f.innerHTML='🦜 <b>Le perroquet souffle :</b> '+Q[S.i][3];f.hidden=false;};
+$('j-time').onclick=function(){if(!S.jok.time)return;S.jok.time=0;this.disabled=true;S.limit+=10000;};
+function combo(t){var c=$('combo');c.textContent=t;c.classList.remove('show');void c.offsetWidth;c.classList.add('show');}
+
+function grade(){return S.good>=14?'Capitaine Historien':S.good>=11?'Maître':S.good>=7?'Matelot':'Mousse';}
+function end(){
+  var g=grade(); S.grade=g;
+  $('e-title').textContent=S.name+', vous êtes admis'+' : '+g+' !';
+  $('e-score').textContent=S.score.toLocaleString('fr-FR')+' pts';
+  var txt={'Mousse':'Bienvenue à bord ! Tout le monde commence mousse — Pléville aussi. L\'École vous fera monter en grade très vite.','Matelot':'Belle traversée ! Vous entrez directement au grade de Matelot. La Haute Mer n\'a plus de secret pour vous.','Maître':'Impressionnant. Vous entrez au grade de Maître : les archives vous attendent.','Capitaine Historien':'Exceptionnel ! Vous entrez avec le grade de Capitaine Historien. L\'enquête a besoin de vous.'}[g];
+  $('e-text').textContent=txt; $('e-good').textContent=S.good+'/15'; $('e-streak').textContent=S.best;
+  var best=parseInt(store('pv-best')||'0',10); if(S.score>best) store('pv-best',String(S.score));
+  drawLetter(g); shareLinks(g); loadBoard(); show('s-end'); confetti();
+}
+function shareText(g){return 'Je viens d\'être admis·e '+g+' à l\'École navale des Capitaines Historiens avec '+S.score.toLocaleString('fr-FR')+' points ⚓ Saurez-vous faire mieux ?';}
+function shareLinks(g){var url='https://pleville.com/concours-d-entree',t=shareText(g);
+  $('sh-x').href='https://twitter.com/intent/tweet?text='+encodeURIComponent(t+' #ConcoursCorsaire')+'&url='+encodeURIComponent(url);
+  $('sh-fb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url);
+  $('sh-li').href='https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(url);
+  $('sh-wa').href='https://wa.me/?text='+encodeURIComponent(t+' '+url);
+  $('sh-copy').onclick=function(){var b=this;try{navigator.clipboard.writeText(t+' '+url).then(function(){b.textContent='✅ Copié !';});}catch(e){b.textContent=url;}};
+}
+var logo=new Image(); logo.src='/assets/ecole-logo.svg?v=5';
+function drawLetter(g){
+  var c=$('letter'),x=c.getContext('2d'),W=c.width,H=c.height;
+  var gr=x.createLinearGradient(0,0,0,H);gr.addColorStop(0,'#0d5f6b');gr.addColorStop(1,'#082f37');x.fillStyle=gr;x.fillRect(0,0,W,H);
+  x.fillStyle='#F6F1E6';rr(x,60,60,W-120,H-120,36);x.fill();
+  x.strokeStyle='#0B3D6B';x.lineWidth=6;rr(x,84,84,W-168,H-168,28);x.stroke();
+  x.setLineDash([6,10]);x.lineWidth=2;rr(x,104,104,W-208,H-208,22);x.stroke();x.setLineDash([]);
+  function drawRest(){
+    x.textAlign='center';x.fillStyle='#FF7A1A';x.font='700 34px Fredoka, Poppins, sans-serif';x.fillText('LETTRE D\'ADMISSION',W/2,560);
+    x.fillStyle='#0B3D6B';x.font='600 30px Nunito, sans-serif';x.fillText('L\'École navale des Capitaines Historiens',W/2,610);
+    x.fillText('certifie que le corsaire',W/2,655);
+    x.font='700 '+(S.name.length>18?62:76)+'px Fredoka, Poppins, sans-serif';x.fillStyle='#17343c';x.fillText(S.name,W/2,760);
+    x.font='600 30px Nunito, sans-serif';x.fillStyle='#0B3D6B';x.fillText('commandant le navire « '+S.ship+' »',W/2,815);
+    x.fillText('est admis au grade de',W/2,880);
+    x.fillStyle='#FF7A1A';rr(x,W/2-330,905,660,110,55);x.fill();
+    x.fillStyle='#FFFDF8';x.font='700 '+(g.length>12?50:62)+'px Fredoka, Poppins, sans-serif';x.fillText(g.toUpperCase(),W/2,982);
+    x.fillStyle='#0B3D6B';x.font='700 44px Fredoka, Poppins, sans-serif';x.fillText(S.score.toLocaleString('fr-FR')+' points · '+S.good+'/15 · bordée de '+S.best,W/2,1090);
+    var d=new Date();x.font='600 26px Nunito, sans-serif';x.fillText('Fait à Granville, le '+d.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'}),W/2,1150);
+    x.font='800 30px Nunito, sans-serif';x.fillStyle='#FF7A1A';x.fillText('pleville.com/concours-d-entree',W/2,1215);
+  }
+  function drawLogo(){try{x.drawImage(logo,W/2-190,110,380,380);}catch(e){}}
+  if(logo.complete){drawLogo();drawRest();}else{logo.onload=function(){drawLetter(g)};drawRest();}
+}
+function rr(x,a,b,w,h,r){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath();}
+$('dl').onclick=function(){var a=document.createElement('a');a.download='lettre-admission-ecole-navale.png';a.href=$('letter').toDataURL('image/png');a.click();};
+$('save').onclick=function(){
+  if(S.saved)return; var b=this; b.disabled=true;
+  api('ecole_admissions',{method:'POST',headers:{Prefer:'return=representation'},body:JSON.stringify({nom_corsaire:S.name,score:S.score,bonnes:S.good,grade:S.grade,navire:S.ship})})
+  .then(function(r){S.saved=true;S.myId=r&&r[0]&&r[0].id;$('save-msg').textContent='⚓ Votre nom est gravé au tableau des admis !';b.textContent='✅ Nom gravé';loadBoard();})
+  .catch(function(){$('save-msg').textContent='Le tableau ne répond pas pour le moment. Réessayez dans un instant.';b.disabled=false;});
+};
+function loadBoard(){
+  api('ecole_admissions?select=id,nom_corsaire,score,grade,navire&order=score.desc,created_at.asc&limit=10').then(function(d){
+    $('board').innerHTML=d.length?d.map(function(r){return '<li'+(r.id===S.myId?' class="me"':'')+'><span>'+esc(r.nom_corsaire)+' <small>· '+esc(r.grade)+(r.navire?' · '+esc(r.navire):'')+'</small></span><strong>'+r.score.toLocaleString('fr-FR')+'</strong></li>';}).join(''):'<li>Soyez le premier admis !</li>';
+  }).catch(function(){$('board').innerHTML='<li>Tableau momentanément indisponible.</li>';});
+  fetch(SB+'ecole_admissions?select=id&score=gt.'+S.score,{headers:{apikey:KEY,Authorization:'Bearer '+KEY,Prefer:'count=exact',Range:'0-0'}}).then(function(r){var c=r.headers.get('content-range');if(c){$('e-rank').textContent=(parseInt(c.split('/')[1],10)+1)+'ᵉ';}}).catch(function(){});
+}
+$('again').onclick=function(){S.i=0;S.score=0;S.good=0;S.streak=0;S.best=0;S.saved=false;S.myId=null;S.jok={'50':1,hint:1,time:1};$('save').disabled=false;$('save').textContent='🏆 Graver mon nom au tableau des admis';$('save-msg').textContent='';startRound(0);};
+
+function confetti(){
+  var c=$('confetti'),x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;var P=[],cols=['#ffc23d','#ff6b57','#3cc1d1','#ffffff','#5fd39d'];
+  for(var i=0;i<160;i++)P.push({x:Math.random()*c.width,y:-20-Math.random()*c.height*.5,vx:-2+Math.random()*4,vy:2+Math.random()*4,s:4+Math.random()*6,c:cols[i%cols.length],r:Math.random()*6});
+  var t=0;(function f(){x.clearRect(0,0,c.width,c.height);P.forEach(function(p){p.x+=p.vx;p.y+=p.vy;p.r+=.1;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.s/2,-p.s/2,p.s,p.s*.6);x.restore();});if(++t<220)requestAnimationFrame(f);else x.clearRect(0,0,c.width,c.height);})();
+}
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div><strong>Éditions Sutterfield</strong><br>36 rue Doudeauville, 75018 Paris<br>
+    <a href="mailto:olivier.legrand@sutterfield.fr">olivier.legrand@sutterfield.fr</a></div>
+    <div>Site lancé le 18 juin 2026, date d'anniversaire de Pléville.<br>
+    Copiez tous les textes dont vous avez besoin pour instruire vos proches, vos amis, vos élèves.<br>
+    Images d'archives : voir le crédit sous chaque image.</div>
+    <div><a href="/concours-d-entree">Concours d'entrée</a><br><a href="/news-maritime">News Maritime</a><br><a href="/inspection-generale">Inspection générale</a><br><a href="/le-chapitre">Le Chapitre</a><br><a href="/about-3-3">Presse</a></div>
+    <div><a href="/plan-du-site">Plan du site</a><br><a href="/portfolio">Les recherches</a><br><a href="/mentions-legales">Mentions légales</a></div>
+  </div>
+</footer>
+<script>
+document.querySelector('.menu-toggle').addEventListener('click', function () {
+  var n = document.getElementById('nav'); var o = n.classList.toggle('open');
+  this.setAttribute('aria-expanded', o);
+});
+</script>
+</body>
+</html>

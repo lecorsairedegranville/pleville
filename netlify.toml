@@ -1,0 +1,16 @@
+[build]
+  publish = "."
+
+# Les adresses Wix sont conservées telles quelles : /le-quizz sert le-quizz.html, etc.
+# Netlify sert automatiquement /page depuis page.html.
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"

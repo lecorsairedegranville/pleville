@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>News Maritime Atlantique : protection, dangers et solutions</title>
+<meta name="description" content="Pleville.com|L&#x27;actualité maritime Atlantique (de la pointe bretonne au Pays basque) mise à jour chaque jour : protection des mers, dangers, solutions, avec le lien avec l&#x27;histoire des corsaires. Chaque information est vérifiée.">
+<meta property="og:title" content="News Maritime Atlantique : protection, dangers et solutions">
+<meta property="og:description" content="Pleville.com|L&#x27;actualité maritime Atlantique (de la pointe bretonne au Pays basque) mise à jour chaque jour : protection des mers, dangers, solutions, avec le lien avec l&#x27;histoire des corsaires. Chaque information est vérifiée.">
+<meta property="og:site_name" content="Corsaire Georges-René Pléville Le Pelley">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.pleville.com/news-maritime-atlantique">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&display=swap">
+<link rel="stylesheet" href="/assets/style.css?v=20">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Pléville Le Pelley<small>Corsaire de Granville · 1726-1805</small></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <ul class="nav" id="nav">
+      <li><a href="/accueil-pleville">Accueil</a></li>
+      <li><a href="/le-quizz">Course Duvivier</a></li>
+      <li><a href="/about-5-2">Avis de recherche</a></li>
+      <li><a href="/georges-rene-pleville-le-pelley">Pléville Le Pelley</a></li>
+      <li><a href="/copie-de-granville-1726">Granville 1731</a></li>
+      <li><a href="/ecole-navale">École navale</a></li>
+      <li><a href="/about-3-3">Presse</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="/about-3-4">Alerte IA</a></li>
+    </ul>
+  </div>
+</header>
+<div class="depart" id="appel">
+  <div class="dep-in">
+    <a class="dep-titre" href="https://caporigines.com/#quiz" title="S'inscrire et jouer : gratuit, en une minute">🏁 La Course Duvivier</a>
+    <a class="dep-ins" href="https://caporigines.com/#quiz">⚓ Enregistrement pour la course<small>Nouveau joueur : gratuit, en une minute</small></a>
+    <p class="dep-fin">Embarquement jusqu'au <b>dimanche 6 décembre à minuit</b><span id="appel-cd"></span></p>
+  </div>
+</div>
+<script>
+(function(){var fin=new Date('2026-12-07T00:00:00+01:00'),b=document.getElementById('appel'),c=document.getElementById('appel-cd');
+function t(){var ms=fin-new Date();if(ms<=0){b.remove();return;}var j=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
+c.textContent=' · encore '+(j?j+' j ':'')+h+' h'+(j?'':' '+m+' min');}t();setInterval(t,60000);})();
+</script>
+<main>
+<section class="hero" style="padding-bottom:18px"><div class="wrap">
+<span class="kicker">Mise à jour chaque jour · vérifiée</span>
+<h1>News Maritime · Atlantique</h1><p class="lead">L'actualité de la mer, de la pointe bretonne au Pays basque. Ce qui la menace, ce qui la protège, ce qui marche.</p>
+<nav class="ztabs" aria-label="Zones maritimes"><a href="/news-maritime">🇫🇷 France</a><a href="/news-maritime-manche">Manche & mer du Nord</a><a href="/news-maritime-atlantique" class="on">Atlantique</a><a href="/news-maritime-mediterranee">Méditerranée</a><a href="/news-maritime-outre-mer">Outre-mer</a></nav>
+</div></section>
+<section style="padding-top:8px"><div class="wrap">
+<div class="nchips"><button type="button" class="on" data-f="">Tout</button><button type="button" data-f="Protection">🛡️ Protection</button><button type="button" data-f="Danger">⚠️ Dangers</button><button type="button" data-f="Solution">💡 Solutions</button><button type="button" data-f="Actualité">📰 Actualité</button><button type="button" data-f="anomalie">🚩 Anomalies</button><span id="ncount"></span></div>
+<div id="news" data-zone="atlantique"><p>Chargement des actualités…</p></div>
+<p class="badges" style="font-size:.9rem"><span class="nver ok" style="background:#d9f2e6">✅ Vérifié</span><span style="background:#fff3cf">🔎 En vérification</span><span style="background:#ffe1dc">🚩 Anomalie signalée</span><span style="background:#e2ecff">✏️ Corrigé</span> &nbsp;Chaque article passe au crible de l'<a href="/inspection-generale">Inspection générale</a> : 3 sources indépendantes pour être « Vérifié » (<a href="/le-chapitre">la Règle du Chapitre</a>).</p>
+<div class="notice" style="margin-top:22px"><strong>Testez-vous sur l'actualité :</strong> une question du <a href="/concours-d-entree">concours d'entrée de l'École navale</a> porte sur les nouvelles de la semaine. Vous repérez une erreur ou une infox maritime ? <a href="/inspection-generale#signaler">Signalez-la à l'Inspection générale</a>.</div>
+</div></section>
+<script src="/assets/news.js?v=3" defer></script>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div><strong>Éditions Sutterfield</strong><br>36 rue Doudeauville, 75018 Paris<br>
+    <a href="mailto:olivier.legrand@sutterfield.fr">olivier.legrand@sutterfield.fr</a></div>
+    <div>Site lancé le 18 juin 2026, date d'anniversaire de Pléville.<br>
+    Copiez tous les textes dont vous avez besoin pour instruire vos proches, vos amis, vos élèves.<br>
+    Images d'archives : voir le crédit sous chaque image.</div>
+    <div><a href="/concours-d-entree">Concours d'entrée</a><br><a href="/news-maritime">News Maritime</a><br><a href="/inspection-generale">Inspection générale</a><br><a href="/le-chapitre">Le Chapitre</a><br><a href="/about-3-3">Presse</a></div>
+    <div><a href="/plan-du-site">Plan du site</a><br><a href="/portfolio">Les recherches</a><br><a href="/mentions-legales">Mentions légales</a></div>
+  </div>
+</footer>
+<script>
+document.querySelector('.menu-toggle').addEventListener('click', function () {
+  var n = document.getElementById('nav'); var o = n.classList.toggle('open');
+  this.setAttribute('aria-expanded', o);
+});
+</script>
+</body>
+</html>

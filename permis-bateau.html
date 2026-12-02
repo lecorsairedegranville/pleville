@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Permis bateau : le code en ligne, gratuit, ludique et illustré</title>
+<meta name="description" content="Pleville.com|Entraînez-vous au permis plaisance option côtière comme au code de la route : 8 thèmes illustrés, bouées dessinées, examens blancs de 40 questions (5 fautes au plus), suivi de progression et toutes les démarches officielles. Gratuit.">
+<meta property="og:title" content="Permis bateau : le code en ligne, gratuit, ludique et illustré">
+<meta property="og:description" content="Pleville.com|Entraînez-vous au permis plaisance option côtière comme au code de la route : 8 thèmes illustrés, bouées dessinées, examens blancs de 40 questions (5 fautes au plus), suivi de progression et toutes les démarches officielles. Gratuit.">
+<meta property="og:site_name" content="Corsaire Georges-René Pléville Le Pelley">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.pleville.com/permis-bateau">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&display=swap">
+<link rel="stylesheet" href="/assets/style.css?v=20">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Pléville Le Pelley<small>Corsaire de Granville · 1726-1805</small></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <ul class="nav" id="nav">
+      <li><a href="/accueil-pleville">Accueil</a></li>
+      <li><a href="/le-quizz">Course Duvivier</a></li>
+      <li><a href="/about-5-2">Avis de recherche</a></li>
+      <li><a href="/georges-rene-pleville-le-pelley">Pléville Le Pelley</a></li>
+      <li><a href="/copie-de-granville-1726">Granville 1731</a></li>
+      <li><a href="/ecole-navale">École navale</a></li>
+      <li><a href="/about-3-3">Presse</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="/about-3-4">Alerte IA</a></li>
+    </ul>
+  </div>
+</header>
+<div class="depart" id="appel">
+  <div class="dep-in">
+    <a class="dep-titre" href="https://caporigines.com/#quiz" title="S'inscrire et jouer : gratuit, en une minute">🏁 La Course Duvivier</a>
+    <a class="dep-ins" href="https://caporigines.com/#quiz">⚓ Enregistrement pour la course<small>Nouveau joueur : gratuit, en une minute</small></a>
+    <p class="dep-fin">Embarquement jusqu'au <b>dimanche 6 décembre à minuit</b><span id="appel-cd"></span></p>
+  </div>
+</div>
+<script>
+(function(){var fin=new Date('2026-12-07T00:00:00+01:00'),b=document.getElementById('appel'),c=document.getElementById('appel-cd');
+function t(){var ms=fin-new Date();if(ms<=0){b.remove();return;}var j=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
+c.textContent=' · encore '+(j?j+' j ':'')+h+' h'+(j?'':' '+m+' min');}t();setInterval(t,60000);})();
+</script>
+<main>
+<section class="pb-hero" style="background-image:linear-gradient(100deg,rgba(6,38,48,.92) 0%,rgba(6,38,48,.55) 55%,rgba(6,38,48,.15) 100%),url('https://images.unsplash.com/photo-1567369244263-8f45293b2178?auto=format&fit=crop&w=2000&q=70')">
+  <div class="wrap">
+    <span class="kicker">⛵ École navale · espace Futurs plaisanciers</span>
+    <h1>Le code du bateau,<br>comme une escapade</h1>
+    <p class="lead">Bouées, feux, règles de route, météo, marées… Entraînez-vous au permis plaisance option côtière comme au code de la route, à votre rythme. Chaque bonne réponse vous rapproche du large.</p>
+    <div class="facts" id="prog"></div>
+    <div class="actions" style="margin-top:20px"><a class="btn" href="#themes-zone">🧭 Choisir un thème</a><button type="button" class="btn ghost" id="go-exam">🎓 Examen blanc : 40 questions</button></div>
+    <p class="pb-credit">Photo : Sebastien Le Derout / Unsplash</p>
+  </div>
+</section>
+
+<section id="themes-zone">
+  <div class="wrap">
+    <span class="num"><b>1</b>Larguer les amarres</span>
+    <h2>Huit thèmes, huit escales</h2>
+    <p><span id="nb-q">64</span> questions originales, chacune avec sa correction. Gagnez trois étoiles par thème, puis passez à l'examen blanc.</p>
+    <div class="themes" id="themes"></div>
+  </div>
+</section>
+
+<section id="play" hidden>
+  <div class="wrap narrow">
+    <div class="pb-play">
+      <div class="pb-top"><b id="play-title"></b><span id="p-n"></span></div>
+      <div class="bar"><span id="p-bar"></span></div>
+      <div id="p-img" class="pb-img"></div>
+      <p class="pb-q" id="p-q"></p>
+      <div class="pb-o" id="p-o"></div>
+      <p class="pb-f" id="p-f" hidden></p>
+      <div style="text-align:right"><button type="button" class="btn" id="p-next" hidden>Question suivante →</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="pb-bouees">
+  <div class="wrap">
+    <span class="num"><b>2</b>Lire la mer</span>
+    <h2>Les bouées à connaître par cœur</h2>
+    <p>En Europe, on navigue en « région A » : en rentrant au port, le rouge reste à gauche, le vert à droite. Les cardinales, elles, vous disent de quel côté passer : leurs deux cônes pointent vers les eaux saines.</p>
+    <div class="bq-grid" id="bouees"></div>
+  </div>
+</section>
+
+<section class="pb-photo" style="background-image:linear-gradient(0deg,rgba(8,80,95,.8),rgba(19,138,155,.15)),url('https://images.unsplash.com/photo-1494879540385-bc170b0878a7?auto=format&fit=crop&w=2000&q=70')">
+  <div class="wrap narrow">
+    <p class="pb-big">Les phares de nos côtes s'allument depuis des siècles. Savoir les lire, c'est entrer dans la plus vieille conversation des marins.</p>
+    <p class="pb-credit">Photo : samsommer / Unsplash</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="num"><b>3</b>La traversée</span>
+    <h2>Votre route vers le permis, escale par escale</h2>
+    <ol class="route">
+      <li><span>🩺</span><div><b>Le certificat médical</b>Il atteste votre aptitude (vue, audition). C'est la première pièce du dossier.</div></li>
+      <li><span>🏫</span><div><b>Un établissement de formation agréé</b>Pour une première option, la formation se suit en bateau-école : au moins <b>5 h de théorie</b> et <b>3 h 30 de pratique</b>.</div></li>
+      <li><span>📝</span><div><b>Le « code » : 40 questions</b>Le QCM officiel compte 40 questions ; <b>5 fautes au plus</b> sont admises. C'est là que notre entraînement fait la différence.</div></li>
+      <li><span>⚓</span><div><b>La pratique</b>À la barre, avec le formateur : manœuvres, accostage, homme à la mer.</div></li>
+      <li><span>🎉</span><div><b>Le permis option côtière</b>Dès <b>16 ans</b>, pour un bateau à moteur de plus de 6 CV (4,5 kW), jusqu'à <b>6 milles d'un abri</b>.</div></li>
+      <li><span>🌍</span><div><b>Et après : l'extension hauturière</b>Pour aller au-delà de 6 milles, une fois l'option côtière en poche.</div></li>
+    </ol>
+    <p class="disclaimer"><strong>À savoir :</strong> Pleville.com n'est pas un établissement agréé. Nos questions sont originales, rédigées d'après la réglementation, pour vous entraîner. L'examen officiel se passe après une formation en bateau-école. Règles à jour : <a href="https://www.mer.gouv.fr/le-permis-plaisance-permis-de-conduire-les-bateaux-de-plaisance-moteur">mer.gouv.fr</a> et <a href="https://www.mer.gouv.fr/le-materiel-darmement-et-de-securite-et-les-limites-dutilisation">matériel de sécurité (division 240)</a>.</p>
+  </div>
+</section>
+
+<section class="pb-bouees">
+  <div class="wrap">
+    <span class="num"><b>4</b>Escale culturelle</span>
+    <h2>Ce que les marins de Pléville savaient déjà</h2>
+    <div class="cards">
+      <div class="card"><span class="tag">Le nœud</span><h3>Une corde et un sablier</h3><p>On filait une ligne à nœuds réguliers derrière le navire et on comptait ceux qui passaient pendant un tour de sablier : d'où la vitesse en « nœuds ».</p></div>
+      <div class="card"><span class="tag">Le mille</span><h3>Une minute du globe</h3><p>Le mille marin (1 852 m) vaut une minute de latitude : c'est pour cela qu'on mesure les distances sur le bord de la carte.</p></div>
+      <div class="card"><span class="tag">Tribord</span><h3>Le côté du gouvernail</h3><p>Le mot vient du néerlandais <i>stierboord</i> : le bord où l'on gouvernait, avec un aviron placé à droite, à l'arrière des anciens navires. Bâbord vient de <i>bakboord</i>, le bord du dos du barreur.</p></div>
+    </div>
+    <div class="actions" style="margin-top:20px"><a class="btn" href="/ecole-navale">🎓 Retour à l'École navale</a><a class="btn ghost dark" href="/concours-d-entree">⚓ Passer le concours d'entrée</a></div>
+  </div>
+</section>
+<p class="pb-credit" style="text-align:center;color:var(--muted)">Crédits photo (Unsplash) : Sebastien Le Derout, Louisa C., Mikael Stenberg, Louis Renaudineau, Vincent Ghilione, Sasha / Make Stories Studio, Jonathan Borba, Reinis Birznieks, Bruno Soares, samsommer.</p>
+<script src="/assets/permis.js?v=2" defer></script>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div><strong>Éditions Sutterfield</strong><br>36 rue Doudeauville, 75018 Paris<br>
+    <a href="mailto:olivier.legrand@sutterfield.fr">olivier.legrand@sutterfield.fr</a></div>
+    <div>Site lancé le 18 juin 2026, date d'anniversaire de Pléville.<br>
+    Copiez tous les textes dont vous avez besoin pour instruire vos proches, vos amis, vos élèves.<br>
+    Images d'archives : voir le crédit sous chaque image.</div>
+    <div><a href="/concours-d-entree">Concours d'entrée</a><br><a href="/news-maritime">News Maritime</a><br><a href="/inspection-generale">Inspection générale</a><br><a href="/le-chapitre">Le Chapitre</a><br><a href="/about-3-3">Presse</a></div>
+    <div><a href="/plan-du-site">Plan du site</a><br><a href="/portfolio">Les recherches</a><br><a href="/mentions-legales">Mentions légales</a></div>
+  </div>
+</footer>
+<script>
+document.querySelector('.menu-toggle').addEventListener('click', function () {
+  var n = document.getElementById('nav'); var o = n.classList.toggle('open');
+  this.setAttribute('aria-expanded', o);
+});
+</script>
+</body>
+</html>

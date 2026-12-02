@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page introuvable</title>
+<meta name="description" content="Pleville.com|Cette page n&#x27;existe pas ou a changé d&#x27;adresse.">
+<meta property="og:title" content="Page introuvable">
+<meta property="og:description" content="Pleville.com|Cette page n&#x27;existe pas ou a changé d&#x27;adresse.">
+<meta property="og:site_name" content="Corsaire Georges-René Pléville Le Pelley">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.pleville.com/404">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&display=swap">
+<link rel="stylesheet" href="/assets/style.css?v=20">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Pléville Le Pelley<small>Corsaire de Granville · 1726-1805</small></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <ul class="nav" id="nav">
+      <li><a href="/accueil-pleville">Accueil</a></li>
+      <li><a href="/le-quizz">Course Duvivier</a></li>
+      <li><a href="/about-5-2">Avis de recherche</a></li>
+      <li><a href="/georges-rene-pleville-le-pelley">Pléville Le Pelley</a></li>
+      <li><a href="/copie-de-granville-1726">Granville 1731</a></li>
+      <li><a href="/ecole-navale">École navale</a></li>
+      <li><a href="/about-3-3">Presse</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="/about-3-4">Alerte IA</a></li>
+    </ul>
+  </div>
+</header>
+<div class="depart" id="appel">
+  <div class="dep-in">
+    <a class="dep-titre" href="https://caporigines.com/#quiz" title="S'inscrire et jouer : gratuit, en une minute">🏁 La Course Duvivier</a>
+    <a class="dep-ins" href="https://caporigines.com/#quiz">⚓ Enregistrement pour la course<small>Nouveau joueur : gratuit, en une minute</small></a>
+    <p class="dep-fin">Embarquement jusqu'au <b>dimanche 6 décembre à minuit</b><span id="appel-cd"></span></p>
+  </div>
+</div>
+<script>
+(function(){var fin=new Date('2026-12-07T00:00:00+01:00'),b=document.getElementById('appel'),c=document.getElementById('appel-cd');
+function t(){var ms=fin-new Date();if(ms<=0){b.remove();return;}var j=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
+c.textContent=' · encore '+(j?j+' j ':'')+h+' h'+(j?'':' '+m+' min');}t();setInterval(t,60000);})();
+</script>
+<main>
+<section class="hero">
+  <div class="wrap narrow">
+    <span class="kicker">Erreur 404</span>
+    <h1>Cap perdu !</h1>
+    <p class="lead">Cette page n'existe pas, ou elle n'a pas encore été reprise de l'ancien site.</p>
+    <div class="actions"><a class="btn" href="/">Retour au port</a></div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div><strong>Éditions Sutterfield</strong><br>36 rue Doudeauville, 75018 Paris<br>
+    <a href="mailto:olivier.legrand@sutterfield.fr">olivier.legrand@sutterfield.fr</a></div>
+    <div>Site lancé le 18 juin 2026, date d'anniversaire de Pléville.<br>
+    Copiez tous les textes dont vous avez besoin pour instruire vos proches, vos amis, vos élèves.<br>
+    Images d'archives : voir le crédit sous chaque image.</div>
+    <div><a href="/concours-d-entree">Concours d'entrée</a><br><a href="/news-maritime">News Maritime</a><br><a href="/inspection-generale">Inspection générale</a><br><a href="/le-chapitre">Le Chapitre</a><br><a href="/about-3-3">Presse</a></div>
+    <div><a href="/plan-du-site">Plan du site</a><br><a href="/portfolio">Les recherches</a><br><a href="/mentions-legales">Mentions légales</a></div>
+  </div>
+</footer>
+<script>
+document.querySelector('.menu-toggle').addEventListener('click', function () {
+  var n = document.getElementById('nav'); var o = n.classList.toggle('open');
+  this.setAttribute('aria-expanded', o);
+});
+</script>
+</body>
+</html>

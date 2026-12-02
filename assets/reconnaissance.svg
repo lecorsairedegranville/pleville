@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Sceau de reconnaissance de l'École navale">
+<defs><linearGradient id="o" gradientUnits="userSpaceOnUse" x1="0" y1="20" x2="0" y2="100"><stop offset="0" stop-color="#F6D77C"/><stop offset=".55" stop-color="#D4A93C"/><stop offset="1" stop-color="#9C7424"/></linearGradient>
+<radialGradient id="m" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#145C78"/><stop offset="1" stop-color="#0A2E45"/></radialGradient></defs>
+<circle cx="60" cy="60" r="59" fill="#071C2C"/>
+<circle cx="60" cy="60" r="53" fill="none" stroke="url(#o)" stroke-width="7" stroke-dasharray="3.2 2.2"/>
+<circle cx="60" cy="60" r="46" fill="url(#m)" stroke="#C9A445" stroke-width="2"/>
+<circle cx="60" cy="60" r="42" fill="none" stroke="#C9A445" stroke-width=".7" stroke-dasharray="1.2 2.4"/>
+<g fill="none" stroke="url(#o)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M60 31 V76"/><path d="M49 39 H71"/><path d="M40 64 Q43 79 60 80 Q77 79 80 64"/></g>
+<circle cx="60" cy="26.5" r="4.5" fill="none" stroke="url(#o)" stroke-width="3"/>
+<g fill="#F2C14E"><polygon points="36,62 44,58 43,67"/><polygon points="84,62 76,58 77,67"/></g>
+<path d="M38 79 Q49 74 60 79 Q71 74 82 79 V93 Q71 88 60 93 Q49 88 38 93 Z" fill="#F3EBD3" stroke="#C9A445" stroke-width="1.6"/>
+<line x1="60" y1="79" x2="60" y2="93" stroke="#C9A445" stroke-width="1.6"/>
+<g fill="#F2C14E"><circle cx="19" cy="60" r="2"/><circle cx="101" cy="60" r="2"/></g>
+</svg>
