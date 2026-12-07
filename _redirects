@@ -4,6 +4,10 @@
 /portfolio-collections/portfolio/*   /:splat.html   200!
 # <<< BUILD
 
+# Domaine lesgourmetsdarmaille.com (alias du projet Netlify) : page unique
+https://www.lesgourmetsdarmaille.com/*  https://lesgourmetsdarmaille.com/  301!
+https://lesgourmetsdarmaille.com/*  /gourmets-darmaille.html  200!
+
 /presse  /about-3-3  301!
 # News Maritime : page France forcée, anciennes adresses de zone
 /news-maritime          /news-maritime.html   200!
