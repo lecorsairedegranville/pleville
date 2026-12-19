@@ -36,13 +36,13 @@
 </header>
 <div class="depart" id="appel">
   <div class="dep-in">
-    <a class="dep-titre" href="https://caporigines.com/#quiz" title="S'inscrire et jouer : gratuit, en une minute">🏁 La Course Duvivier</a>
-    <a class="dep-ins" href="https://caporigines.com/#quiz">⚓ Enregistrement pour la course<small>Nouveau joueur : gratuit, en une minute</small></a>
-    <p class="dep-fin">Embarquement jusqu'au <b>dimanche 6 décembre à minuit</b><span id="appel-cd"></span></p>
+    <a class="dep-titre" href="https://caporigines.com/#quiz-marathon" title="Jouer au Quiz marathon : gratuit">Le Quiz marathon de Cap Origines</a>
+    <a class="dep-ins" href="https://caporigines.com/#quiz-marathon">Prendre le départ<small>100 questions, 10 secondes chacune · gratuit</small></a>
+    <p class="dep-fin">Course ouverte jusqu'au <b>dimanche 20 décembre à 16 h</b><span id="appel-cd"></span> · une seule tentative, sans IA</p>
   </div>
 </div>
 <script>
-(function(){var fin=new Date('2026-12-07T00:00:00+01:00'),b=document.getElementById('appel'),c=document.getElementById('appel-cd');
+(function(){var fin=new Date('2026-12-20T16:00:00+01:00'),b=document.getElementById('appel'),c=document.getElementById('appel-cd');
 function t(){var ms=fin-new Date();if(ms<=0){b.remove();return;}var j=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
 c.textContent=' · encore '+(j?j+' j ':'')+h+' h'+(j?'':' '+m+' min');}t();setInterval(t,60000);})();
 </script>
