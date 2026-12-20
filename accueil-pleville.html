@@ -41,7 +41,11 @@
     <p class="dep-fin">Revanche pour tous le <b>week-end prochain, 26 et 27 décembre</b> · gratuit, sans IA</p>
   </div>
 </div>
-<script>(function(){if(new Date()>new Date('2026-12-26T00:00:00+01:00')){var b=document.getElementById('appel');if(b)b.remove();}})();</script>
+<script>(function(){var b=document.getElementById('appel'),t=new Date();if(!b)return;
+if(t>=new Date('2026-12-27T16:00:00+01:00')){b.remove();return;}
+if(t>=new Date('2026-12-26T00:00:00+01:00')){b.querySelector('.dep-titre').textContent='Quiz marathon n° 2 de Cap Origines : la revanche !';
+var a=b.querySelector('.dep-ins');a.innerHTML='Prendre le départ<small>100 questions, dont la moitié sur les Premières Nations, la forêt et le Canada · gratuit</small>';
+b.querySelector('.dep-fin').innerHTML='Du <b>samedi 26 décembre à 10 h au dimanche 27 décembre à 16 h</b> · une seule course, sans reprise, sans IA';}})();</script>
 <main>
 <section class="bio-hero">
 <div class="wrap grid">
