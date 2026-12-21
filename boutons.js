@@ -1,0 +1,3 @@
+/* Clic sonore des boutons de verre (un seul tic, bref) */
+(function(){var ctx;function tic(){try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();if(ctx.state==="suspended")ctx.resume();var t=ctx.currentTime,o=ctx.createOscillator(),g=ctx.createGain();o.type="triangle";o.frequency.setValueAtTime(2200,t);o.frequency.exponentialRampToValueAtTime(500,t+.04);g.gain.setValueAtTime(.18,t);g.gain.exponentialRampToValueAtTime(.001,t+.07);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+.08);}catch(e){}}
+document.addEventListener("pointerdown",function(e){var b=e.target.closest&&e.target.closest(".btn,.nav a,.menu-toggle,.dep-ins,.rc-next,.rc-act button");if(b)tic();},true);})();
