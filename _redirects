@@ -5,14 +5,6 @@
 # <<< BUILD
 
 
-/presse  /about-3-3  301!
-# News Maritime : page France forcée, anciennes adresses de zone
-/news-maritime          /news-maritime.html   200!
-/news-maritime/         /news-maritime.html   200!
-/news-maritime/manche        /news-maritime-manche        301!
-/news-maritime/atlantique    /news-maritime-atlantique    301!
-/news-maritime/mediterranee  /news-maritime-mediterranee  301!
-/news-maritime/outre-mer     /news-maritime-outre-mer     301!
 
 
 # Pages de modèle Wix jamais utilisées (boutique, réservations, événements) : renvoi vers l'accueil
@@ -25,3 +17,13 @@
 /booking-calendar/*             /   301
 /about-2                        /about-1-2   301
 /portfolio-collections/portfolio  /portfolio   301
+
+# Pages retirées le 21.12.2026 (le site ne parle plus que de Pléville) : adresses conservées, renvoi vers l'accueil
+/ecole-navale           /   301!
+/concours-d-entree      /   301!
+/permis-bateau          /   301!
+/news-maritime          /   301!
+/news-maritime/*        /   301!
+/news-maritime-*        /   301!
+/about-3-3              /   301!
+/presse                 /   301!
