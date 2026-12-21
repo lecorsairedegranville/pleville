@@ -1,0 +1,61 @@
+/* Pleville.com : style Éditions Sutterfield (bleu nuit, or, papier crème, bordeaux) */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Public+Sans:wght@400;600;700&display=swap");
+:root,:root *{color-scheme:light}
+:root{--bg:#FBF5E6;--surface:#FFFDF6;--surface-2:#F4EAD3;--ink:#2A1B0E;--muted:#5C4A36;--line:#B9A27A;
+--sea:#8B1A10;--sea-deep:#1B2A41;--sea-ink:#FBF5E6;--sun:#C9A445;--coral:#8B1A10;--coral-ink:#FBF5E6;
+--shadow:0 4px 12px rgba(42,27,14,.18);--font-display:"Noto Serif",Georgia,serif;--font-body:"Noto Serif",Georgia,serif;--ui:"Public Sans",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#FBF5E6;--surface:#FFFDF6;--surface-2:#F4EAD3;--ink:#2A1B0E;--muted:#5C4A36;--line:#B9A27A;--sea:#8B1A10;--sea-deep:#1B2A41;--sea-ink:#FBF5E6;--sun:#C9A445;--coral:#8B1A10;--coral-ink:#FBF5E6;--shadow:0 4px 12px rgba(42,27,14,.18)}}
+body{font-size:18px;line-height:1.7}
+h1,h2,h3{font-family:var(--font-display);font-weight:700;hyphens:manual}
+h2{color:#8B1A10}
+a{color:#8B1A10}a:hover{color:#5E110A}
+/* En-tête */
+.site-header{background:#1B2A41;border-bottom:4px double #C9A445;box-shadow:none}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--font-display);color:#F3EBD3;white-space:normal}
+.brand::before{content:"";flex:none;width:48px;height:48px;background:url(/assets/sutterfield-embleme.svg) center/contain no-repeat}
+.brand small{font-family:var(--ui);color:#C9A445;letter-spacing:.12em;text-transform:uppercase;opacity:1;font-size:.7rem}
+/* Boutons de verre */
+.btn,.nav a,.menu-toggle,.dep-ins,.rc-next,.rc-act button{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;max-width:100%;line-height:1.25;font-family:var(--ui);font-weight:700;text-decoration:none;text-wrap:balance;border-radius:12px;padding:10px 20px;min-height:44px;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .08s,box-shadow .08s,filter .15s;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);background:linear-gradient(180deg,#B3281B,#7A150C);color:#FBF5E6;border:1px solid #5E110A;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -4px 8px rgba(0,0,0,.35),0 4px 8px rgba(94,17,10,.4)}
+.btn::before,.nav a::before,.menu-toggle::before,.dep-ins::before,.rc-next::before,.rc-act button::before{content:"";position:absolute;left:3px;right:3px;top:2px;height:46%;border-radius:10px 10px 40% 40%/10px 10px 14px 14px;background:linear-gradient(180deg,rgba(255,255,255,.5),rgba(255,255,255,.06));pointer-events:none}
+.btn:hover,.nav a:hover,.dep-ins:hover,.rc-next:hover{filter:brightness(1.1);color:#FBF5E6}
+.btn:active,.nav a:active,.menu-toggle:active,.dep-ins:active,.rc-next:active,.rc-act button:active{transform:translateY(2px) scale(.985);box-shadow:inset 0 2px 6px rgba(0,0,0,.4),0 1px 2px rgba(0,0,0,.3)}
+.btn.ghost,.nav a,.menu-toggle{color:#F3EBD3;background:linear-gradient(180deg,rgba(243,235,211,.28),rgba(243,235,211,.10));border:1px solid rgba(243,235,211,.45);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -3px 6px rgba(0,0,0,.28),0 3px 6px rgba(0,0,0,.35)}
+.btn.ghost.dark{color:#8B1A10;background:linear-gradient(180deg,rgba(255,255,255,.85),rgba(139,26,16,.12));border:1px solid rgba(139,26,16,.55);box-shadow:inset 0 1px 0 #fff,inset 0 -3px 6px rgba(139,26,16,.22),0 3px 6px rgba(42,27,14,.25)}
+.nav{flex-wrap:wrap;gap:8px 10px}
+.nav a{padding:8px 14px;min-height:40px;font-size:.92rem;white-space:normal;font-weight:600}
+.nav a[aria-current="page"]{color:#F0D582;border-color:#C9A445;background:linear-gradient(180deg,rgba(201,164,69,.45),rgba(201,164,69,.15))}
+.menu-toggle{display:none}
+@media (max-width:1180px){.menu-toggle{display:inline-flex}.nav{background:#1B2A41;top:100%;flex-direction:row;flex-wrap:wrap}}
+/* Fonds */
+.bio-hero,.hero{background:#1B2A41;color:#F3EBD3;border-bottom:4px double #C9A445}
+.bio-hero h1{color:#FBF5E6}
+.bio-hero .kicker,.hero .kicker{background:transparent;color:#C9A445;letter-spacing:.14em;text-transform:uppercase;font-family:var(--ui);padding:0}
+.card{border-top:3px double #8B1A10;border-radius:4px;background:#FFFDF6;border:1px solid #B9A27A}
+.card .tag{color:#8B1A10;letter-spacing:.12em;font-family:var(--ui)}
+.site-footer{background:#1B2A41;color:#F3EBD3;border-top:4px double #C9A445}
+.site-footer a{color:#F3EBD3}
+.site-footer small{display:block;margin-top:6px;opacity:.85}
+.depart{background:#1B2A41;color:#F3EBD3;border-bottom:1px solid #C9A445}
+.chapter.solo:nth-of-type(even){background:#F4EAD3}
+/* Livres */
+.livre{padding:40px 0}.livre .wrap{max-width:820px}
+.livre .sur{font:700 .8rem var(--ui);letter-spacing:.2em;text-transform:uppercase;color:#8B1A10;text-align:center;margin:0}
+.livre h2{text-align:center;font-style:italic;margin:.2em 0 .1em}
+.livre .orne{text-align:center;color:#8B1A10;margin:0 0 14px}
+.tabula{list-style:none;margin:0;padding:0;border-top:2px solid #2A1B0E;border-bottom:2px solid #2A1B0E}
+.tabula li{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;padding:11px 6px;border-bottom:1px solid #B9A27A}
+.tabula li:last-child{border-bottom:0}
+.tabula b{font-family:var(--ui);color:#8B1A10;min-width:76px}
+.tabula span{flex:1 1 220px}
+.tabula em{font:600 .85rem var(--ui);color:#5C4A36;font-style:normal;margin-left:auto}
+.cartouche{max-width:820px;margin:28px auto;border:1px solid #B9A27A;outline:1px solid #B9A27A;outline-offset:3px;background:#F4EAD3;padding:18px 22px;text-align:center}
+.cartouche .sur{font:700 .8rem var(--ui);letter-spacing:.16em;text-transform:uppercase;color:#8B1A10;margin:0 0 6px}
+.cartouche p{margin:.3em 0}
+.mentions{max-width:820px;margin:0 auto;padding:0;list-style:none;border-top:2px solid #2A1B0E;border-bottom:2px solid #2A1B0E}
+.mentions li{padding:10px 6px;border-bottom:1px solid #B9A27A}.mentions li:last-child{border-bottom:0}
+.mentions b{font-family:var(--ui);color:#8B1A10}
+.brand{white-space:nowrap;flex:none}
+.brand small{display:none}
+.site-header .wrap{padding-top:8px;padding-bottom:8px;max-width:1240px}
+.nav a{padding:8px 11px;font-size:.88rem;white-space:nowrap}
+@media (max-width:1180px){.nav a{white-space:normal}.brand{font-size:1.1rem}}
