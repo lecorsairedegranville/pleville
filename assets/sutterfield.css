@@ -59,3 +59,34 @@ a{color:#8B1A10}a:hover{color:#5E110A}
 .site-header .wrap{padding-top:8px;padding-bottom:8px;max-width:1240px}
 .nav a{padding:8px 11px;font-size:.88rem;white-space:nowrap}
 @media (max-width:1180px){.nav a{white-space:normal}.brand{font-size:1.1rem}}
+/* Espaces réduits de moitié (21.12) */
+body{line-height:1.45}
+p{margin:0 0 .5em}
+h1,h2,h3{margin-bottom:.25em}
+.wrap{padding:0 12px}
+main section{padding:16px 0}
+main section.chapter{padding:20px 0}
+main section.livre{padding:12px 0}
+main section.reco{padding:24px 0 28px}
+.hero{padding:32px 0 28px}
+.bio-hero{padding:28px 0 20px}
+.hero .grid,.bio-hero .grid{gap:20px}
+.chapter .wrap{gap:22px}
+.cards{gap:9px;margin-top:9px}
+.card{padding:12px}
+.actions{gap:6px;margin-top:11px}
+figure{margin:0 0 .7em}
+.site-header .wrap{gap:8px;min-height:0}
+.nav{gap:4px 5px}
+.nav a{padding:5px 9px;min-height:36px}
+.site-footer{padding:18px 0}
+.site-footer .wrap{gap:10px}
+.dep-in{padding:9px 12px 7px}
+.reco-top{gap:9px;margin-bottom:8px}
+.reco-play{padding:9px 10px 10px}
+.cartouche{margin:14px auto;padding:9px 12px}
+.livre .orne{margin-bottom:7px}
+.tabula li{padding:5px 4px;gap:1px 6px}
+.mentions li{padding:5px 4px}
+.btn,.dep-ins,.rc-next,.rc-act button,.menu-toggle{padding:6px 14px;min-height:40px}
+@media (max-width:860px){.chapter .wrap{gap:10px}}
