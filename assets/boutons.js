@@ -22,3 +22,14 @@ function touche(e){if(e.key==="Escape")fermer();else if(e.key==="Tab"){e.prevent
 x.addEventListener("click",fermer);a.addEventListener("click",noter);d.addEventListener("click",function(e){if(e.target===d)fermer();});document.addEventListener("keydown",touche);
 document.body.appendChild(d);x.focus();}
 if(document.body)ouvrir();else document.addEventListener("DOMContentLoaded",ouvrir);})();
+
+/* Incrustation permanente « Course Duvivier sur Cap Origines » (27.12.2026). Bandeau fixe en bas, sur toutes les pages, sans fermeture. */
+(function(){function poser(){if(document.querySelector(".pl-perm"))return;
+var s=document.createElement("style");s.textContent=".pl-perm{position:fixed;left:0;right:0;bottom:0;z-index:1500;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 18px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#1B2A41;color:#F3EBD3;border-top:4px double #C9A445;text-align:center;font:400 16px/1.45 'Noto Serif',Georgia,serif}.pl-perm p{margin:0;max-width:760px}.pl-perm a.btn{display:inline-block;max-width:100%;white-space:normal;text-align:center}@media(max-width:600px){.pl-perm{font-size:13.5px;gap:6px;padding-top:8px}}";
+document.head.appendChild(s);
+var b=document.createElement("aside");b.className="pl-perm";b.setAttribute("aria-label","Course Duvivier sur Cap Origines");
+b.innerHTML='<p>Vous voulez partir \u00e0 la recherche des descendants de nos anc\u00eatres granvillais, install\u00e9s aujourd\u2019hui au Qu\u00e9bec ?</p><a class="btn" href="https://caporigines.com/#bureau-penouille">Participez \u00e0 la Course Duvivier sur Cap Origines !</a>';
+document.body.appendChild(b);
+function place(){document.body.style.paddingBottom=b.offsetHeight+"px";}
+place();window.addEventListener("resize",place);if(window.ResizeObserver)new ResizeObserver(place).observe(b);}
+if(document.body)poser();else document.addEventListener("DOMContentLoaded",poser);})();
